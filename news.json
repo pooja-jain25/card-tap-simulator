@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "fintech": [
     {
       "date": "2027-02-17",
@@ -52,52 +52,52 @@
   ],
   "crypto": [
     {
-      "date": "2026-11-29",
-      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "date": "2026-12-01",
+      "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+      "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148"
     },
     {
-      "date": "2026-11-29",
-      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "date": "2026-11-30",
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
+      "title": "U.S. Senate committee advances CFTC nominees to final vote",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote"
+    },
+    {
+      "date": "2026-11-30",
       "title": "Here\u2019s what happened in crypto today",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "date": "2026-11-29",
-      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "date": "2026-11-30",
+      "title": "USD1 recovered its peg, but can Gate\u2019s customers get their tokens back on time?",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-      "date": "2026-11-29",
-      "title": "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "AI agents can already move money \u2014 who is accountable when they get it wrong?",
+      "date": "2026-11-30",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
   ]
 }
