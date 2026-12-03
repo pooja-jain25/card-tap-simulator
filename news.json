@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "fintech": [
     {
       "date": "2027-02-17",
@@ -44,60 +44,60 @@
       "url": "https://www.finextra.com/event-info/649/an-industry-in-motion-why-real-time-becomes-the-foundation-for-everything-in-2027?utm_medium=rssfinextra&utm_source=finextrafeed"
     },
     {
-      "date": "2026-12-02",
-      "title": "Financial messaging at a tipping point: A blueprint for modern platforms",
+      "date": "2026-12-03",
+      "title": "US government's cryptography warning sends bitcoin crashing",
       "source": "Finextra",
-      "url": "https://www.finextra.com/event-info/647/financial-messaging-at-a-tipping-point-a-blueprint-for-modern-platforms?utm_medium=rssfinextra&utm_source=finextrafeed"
+      "url": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing?utm_medium=rssfinextra&utm_source=finextrafeed"
     }
   ],
   "crypto": [
     {
-      "date": "2026-12-02",
-      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+      "date": "2026-12-03",
+      "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003"
+      "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
     },
     {
-      "date": "2026-12-02",
-      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "New York court adopts Kalshi\u2019s proposal limiting sports prediction markets to users 21 and older",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "\u2018I am not going away\u2019: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "date": "2026-12-03",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop"
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
     },
     {
-      "date": "2026-12-02",
-      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+      "date": "2026-12-03",
+      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21"
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Lido expands into lending with checks for stolen crypto collateral",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees"
     }
   ]
 }
