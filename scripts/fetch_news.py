@@ -8,7 +8,7 @@ import json
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 FEEDS = {
@@ -24,6 +24,8 @@ FEEDS = {
     ],
 }
 PER_CATEGORY = 8
+PER_SOURCE = 3          # keep any one site from filling the list
+SKIP_URL_PARTS = ("/event-info/", "/events/", "/webinar")  # event listings, not news
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 
@@ -52,13 +54,21 @@ def fetch(source, url):
         link = it.find(f"{ATOM}link")
         items.append((it.findtext(f"{ATOM}title"), link.get("href") if link is not None else None,
                       it.findtext(f"{ATOM}updated") or it.findtext(f"{ATOM}published")))
+    now = datetime.now(timezone.utc)
     out = []
     for title, link, date in items:
         d = parse_date(date)
-        if title and link and d:
-            if d.tzinfo is None:
-                d = d.replace(tzinfo=timezone.utc)
-            out.append({"date": d, "title": " ".join(title.split()), "source": source, "url": link.strip()})
+        if not (title and link and d):
+            continue
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        link = link.strip()
+        # Skip future-dated items (event listings) and anything that isn't a news article.
+        if d > now + timedelta(days=1) or any(part in link for part in SKIP_URL_PARTS):
+            continue
+        if not link.startswith(("http://", "https://")):
+            continue
+        out.append({"date": d, "title": " ".join(title.split()), "source": source, "url": link})
     return out
 
 
@@ -73,12 +83,14 @@ def main():
                 any_ok = True
             except Exception as e:  # keep going if one feed is down
                 print(f"skip {source}: {e}", file=sys.stderr)
-        seen, items = set(), []
+        seen, per_source, items = set(), {}, []
         for n in sorted(collected, key=lambda x: x["date"], reverse=True):
             key = n["title"].lower()
-            if key not in seen:
-                seen.add(key)
-                items.append({**n, "date": n["date"].date().isoformat()})
+            if key in seen or per_source.get(n["source"], 0) >= PER_SOURCE:
+                continue
+            seen.add(key)
+            per_source[n["source"]] = per_source.get(n["source"], 0) + 1
+            items.append({**n, "date": n["date"].date().isoformat()})
         result[cat] = items[:PER_CATEGORY]
     if not any_ok:
         print("every feed failed; leaving news.json unchanged", file=sys.stderr)
