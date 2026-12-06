@@ -51,21 +51,56 @@
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-04",
-      "title": "BNPL use surges for holiday retail",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/",
-      "topic": "Payments"
-    },
-    {
       "date": "2026-12-03",
       "title": "FedNow adds cross-border option",
       "source": "Payments Dive",
       "url": "https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/",
       "topic": "Payments"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "How PayPal is wooing merchants",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
+      "topic": "Payments"
     }
   ],
   "crypto": [
+    {
+      "date": "2026-12-06",
+      "title": "Vitalik Buterin says cryptography behind Ethereum\u2019s validators is \u2018no longer comfortably safe\u2019",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
     {
       "date": "2026-12-05",
       "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
@@ -100,41 +135,6 @@
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
       "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Bitcoin\u2019s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
-      "topic": "Regulation"
     }
   ]
 }
