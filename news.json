@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "fintech": [
-    {
-      "date": "2027-02-17",
-      "title": "Closing the Dispute Gap: How Closer Collaboration Can Reduce Chargebacks",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/event-info/646/closing-the-dispute-gap-how-closer-collaboration-can-reduce-chargebacks?utm_medium=rssfinextra&utm_source=finextrafeed"
-    },
-    {
-      "date": "2027-01-28",
-      "title": "Building the agentic future: A blueprint for European banking institutions",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed"
-    },
-    {
-      "date": "2027-01-26",
-      "title": "Who controls payment initiation? The battle for the future of payments",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
-    },
-    {
-      "date": "2027-01-21",
-      "title": "Agentic commerce at scale: Why trust is the new foundation for payments",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
-    },
-    {
-      "date": "2027-01-20",
-      "title": "How SMEs can simplify cross-border money movement while reducing costs and complexity",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/event-info/641/how-smes-can-simplify-cross-border-money-movement-while-reducing-costs-and-complexity?utm_medium=rssfinextra&utm_source=finextrafeed"
-    },
-    {
-      "date": "2027-01-19",
-      "title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed"
-    },
     {
       "date": "2026-12-05",
       "title": "Retailers Turn Christmas Countdowns Into Holiday Spending",
@@ -48,9 +12,51 @@
       "title": "US Officials Link Recent CIA and FBI Hacks to Chinese Operatives Using AI",
       "source": "PYMNTS",
       "url": "https://www.pymnts.com/cybersecurity/2026/us-officials-link-recent-cia-and-fbi-hacks-to-chinese-operatives-using-ai/"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "FedNow\u2019s Instant Cross-Border Payment Capabilities to Launch Jan. 4",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "What the NSA's Post-Quantum Warning Means for Payments",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33665/what-the-nsas-post-quantum-warning-means-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Amex touts transit payments",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "New York regulator seeks details of AI use in financial services",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "FedNow adds cross-border option",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/"
     }
   ],
   "crypto": [
+    {
+      "date": "2026-12-05",
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
     {
       "date": "2026-12-05",
       "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -92,12 +98,6 @@
       "title": "Binance announces post-quantum upgrade for blockchain security",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
     }
   ]
 }
