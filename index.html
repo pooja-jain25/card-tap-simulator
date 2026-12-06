@@ -195,6 +195,12 @@ input[type="range"] { width: 100%; max-width: 260px; accent-color: var(--accent)
 .pnl.pos { color: var(--ok); } .pnl.neg { color: var(--bad); }
 .mico { width: 30px; height: 30px; color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .paycard.tap, .paycard.tap .waves path { animation: none; } .packet, .track .fill { transition: none; } }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 500 0.82rem var(--font-body); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+.news .topic { display: inline-block; margin-left: 8px; font: 500 0.68rem var(--font-mono); text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
@@ -279,6 +285,7 @@ input[type="range"] { width: 100%; max-width: 260px; accent-color: var(--accent)
   <section class="settle" aria-labelledby="newsFintechH">
     <h2 id="newsFintechH">Latest in fintech and payments</h2>
     <p class="note" id="newsFintechMeta">Loading headlines…</p>
+    <div class="chips" id="chipsFintech" role="group" aria-label="Filter fintech headlines by topic"></div>
     <div class="news" id="newsFintech"></div>
   </section>
   </div>
@@ -410,6 +417,7 @@ input[type="range"] { width: 100%; max-width: 260px; accent-color: var(--accent)
     <section class="settle" aria-labelledby="newsCryptoH">
       <h2 id="newsCryptoH">Latest in crypto and stablecoins</h2>
       <p class="note" id="newsCryptoMeta">Loading headlines…</p>
+      <div class="chips" id="chipsCrypto" role="group" aria-label="Filter crypto headlines by topic"></div>
       <div class="news" id="newsCrypto"></div>
     </section>
   </div>
@@ -713,16 +721,22 @@ calc();
 function esc(t) { return String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 function safeUrl(u) { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : "#"; } catch { return "#"; } }
 function fmtDate(d) { const x = new Date(/^\d{4}-\d{2}-\d{2}$/.test(d) ? d + "T12:00:00" : d); return isNaN(x) ? "" : x.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }); }
-function renderNews(listId, metaId, items, updated) {
-  const el = $(listId);
-  if (!items || !items.length) { $(metaId).textContent = "No headlines available right now."; return; }
-  el.innerHTML = items.slice(0, 8).map(n =>
-    `<a class="item" href="${safeUrl(n.url)}" target="_blank" rel="noopener"><span class="dt">${esc(fmtDate(n.date))}</span><span><span class="hl">${esc(n.title)}</span><br><span class="src">${esc(n.source)}</span></span></a>`).join("");
-  $(metaId).textContent = `Updated ${fmtDate(updated)}. Headlines link to the original source.`;
+const NEWS_FILTER = {};
+function renderNews(listId, metaId, chipsId, items, updated) {
+  const el = $(listId), chips = $(chipsId);
+  if (!items || !items.length) { $(metaId).textContent = "No headlines available right now."; chips.innerHTML = ""; return; }
+  const topics = [...new Set(items.map(n => n.topic).filter(Boolean))];
+  const active = NEWS_FILTER[listId] || "All";
+  chips.innerHTML = topics.length ? ["All", ...topics].map(t => `<button type="button" class="chip" data-t="${esc(t)}" aria-pressed="${t === active}">${esc(t)}</button>`).join("") : "";
+  chips.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => { NEWS_FILTER[listId] = b.dataset.t; renderNews(listId, metaId, chipsId, items, updated); }));
+  const shown = items.filter(n => active === "All" || n.topic === active).slice(0, 10);
+  el.innerHTML = shown.map(n =>
+    `<a class="item" href="${safeUrl(n.url)}" target="_blank" rel="noopener"><span class="dt">${esc(fmtDate(n.date))}</span><span><span class="hl">${esc(n.title)}</span><br><span class="src">${esc(n.source)}</span>${n.topic ? `<span class="topic">${esc(n.topic)}</span>` : ""}</span></a>`).join("");
+  $(metaId).textContent = `Updated ${fmtDate(updated)}. Only stories that match this page's topics are shown, and headlines link to the original source.`;
 }
 fetch("news.json", { cache: "no-store" })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { renderNews("newsFintech", "newsFintechMeta", d.fintech, d.updated); renderNews("newsCrypto", "newsCryptoMeta", d.crypto, d.updated); })
+  .then(d => { renderNews("newsFintech", "newsFintechMeta", "chipsFintech", d.fintech, d.updated); renderNews("newsCrypto", "newsCryptoMeta", "chipsCrypto", d.crypto, d.updated); })
   .catch(() => { $("newsFintechMeta").textContent = $("newsCryptoMeta").textContent = "Headlines couldn't load. They appear once news.json is published next to this page."; });
 </script>
 </body>
