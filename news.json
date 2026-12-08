@@ -2,25 +2,60 @@
   "updated": "2026-12-08",
   "fintech": [
     {
-      "date": "2026-12-07",
-      "title": "The LEI in 2026: regulation moves ahead of adoption",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33689/the-lei-in-2026-regulation-moves-ahead-of-adoption?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Regulation"
+      "date": "2026-12-08",
+      "title": "Banks Say the Best Place to Stop Bank Fraud Isn\u2019t at Banks",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/banks-say-the-best-place-to-stop-bank-fraud-isnt-at-banks/",
+      "topic": "Banking"
     },
     {
-      "date": "2026-12-07",
-      "title": "Entering Turkey as a Foreign Payment or E-Money Institution: Licensing, Capital and Data Rules",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33687/entering-turkey-as-a-foreign-payment-or-e-money-institution-licensing-capital-and-data-rules?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-08",
+      "title": "Fiserv Brings Real-Time Pay By Bank to Walmart Shoppers",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/",
       "topic": "Payments"
     },
     {
-      "date": "2026-12-07",
-      "title": "Metro Bank business customers shut out of accounts for several days",
+      "date": "2026-12-08",
+      "title": "Synchrony Agrees to Acquire Wayfair\u2019s Card Portfolio",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/credit-cards/2026/synchrony-agrees-to-acquire-wayfairs-card-portfolio/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Finastra and nCino team on commercial lending",
       "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "url": "https://www.finextra.com/pressarticle/111898/finastra-and-ncino-team-on-commercial-lending?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Banking"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Can AI help corporate clients onboard to bank payment services?",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33702/can-ai-help-corporate-clients-onboard-to-bank-payment-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Fiserv speeds up Walmart payments",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "BlindPay adds Visa and Mastercard card payments for stablecoin funding",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111897/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "How to trust AI agent payments",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
+      "topic": "Payments"
     },
     {
       "date": "2026-12-07",
@@ -28,92 +63,78 @@
       "source": "Payments Dive",
       "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
       "topic": "Payments"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Apple maneuvers in wallet lawsuit",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Payments were just the beginning. Here\u2019s what comes next for platforms.",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/spons/payments-were-just-the-beginning-heres-what-comes-next-for-platforms/875815/",
-      "topic": "Payments"
     }
   ],
   "crypto": [
     {
       "date": "2026-12-08",
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+      "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
       "topic": "Infrastructure"
     },
     {
       "date": "2026-12-08",
-      "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+      "title": "Circle defeats medtech company\u2019s bid to recover $1 million in USDC lost to a typo",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
       "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-07",
-      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+      "date": "2026-12-08",
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+      "topic": "Regulation"
     }
   ]
 }
