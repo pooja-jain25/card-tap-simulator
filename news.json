@@ -1,140 +1,119 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "fintech": [
     {
-      "date": "2026-12-05",
-      "title": "FedNow\u2019s Instant Cross-Border Payment Capabilities to Launch Jan. 4",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/news/cross-border-payments/2026/fednows-instant-cross-border-payment-capabilities-to-launch-jan-4/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Analysts Dismiss Crypto Meltdown Threat to US Treasury Bills",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/analysts-dismiss-crypto-meltdown-threat-to-us-treasury-bills/",
-      "topic": "Stablecoins & crypto"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Crypto\u2019s AI Security Threat Could Hit Prices Before It Hits Wallets",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/crypto-ai-security-threat-could-hit-prices-before-wallets/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "What the NSA's Post-Quantum Warning Means for Payments",
+      "date": "2026-12-07",
+      "title": "The LEI in 2026: regulation moves ahead of adoption",
       "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33665/what-the-nsas-post-quantum-warning-means-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Banking"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Amex touts transit payments",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "New York regulator seeks details of AI use in financial services",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "url": "https://www.finextra.com/blogposting/33689/the-lei-in-2026-regulation-moves-ahead-of-adoption?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-03",
-      "title": "FedNow adds cross-border option",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/",
+      "date": "2026-12-07",
+      "title": "Entering Turkey as a Foreign Payment or E-Money Institution: Licensing, Capital and Data Rules",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33687/entering-turkey-as-a-foreign-payment-or-e-money-institution-licensing-capital-and-data-rules?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Payments"
     },
     {
-      "date": "2026-12-03",
-      "title": "How PayPal is wooing merchants",
+      "date": "2026-12-07",
+      "title": "Metro Bank business customers shut out of accounts for several days",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Banking"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Mastercard clutches Cap One cards",
       "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
+      "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Apple maneuvers in wallet lawsuit",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/apple-maneuvers-in-wallet-lawsuit/876553/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Payments were just the beginning. Here\u2019s what comes next for platforms.",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/spons/payments-were-just-the-beginning-heres-what-comes-next-for-platforms/875815/",
       "topic": "Payments"
     }
   ],
   "crypto": [
     {
-      "date": "2026-12-06",
-      "title": "Vitalik Buterin says cryptography behind Ethereum\u2019s validators is \u2018no longer comfortably safe\u2019",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "date": "2026-12-08",
+      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-06",
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "date": "2026-12-08",
+      "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-06",
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "date": "2026-12-07",
+      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
       "source": "Decrypt",
-      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "topic": "Infrastructure"
+      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+      "topic": "Crypto payments"
     },
     {
-      "date": "2026-12-06",
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-07",
+      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-06",
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "date": "2026-12-07",
+      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-05",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "date": "2026-12-07",
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
+      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-05",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "topic": "Stablecoins"
+      "date": "2026-12-07",
+      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+      "topic": "Infrastructure"
     }
   ]
 }
