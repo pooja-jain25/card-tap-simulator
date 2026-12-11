@@ -1,25 +1,60 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "fintech": [
     {
       "date": "2026-12-10",
-      "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "title": "FDIC Clears Affirm to Build Its Own Bank",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/",
       "topic": "Banking"
     },
     {
       "date": "2026-12-10",
-      "title": "Karta raises $50m to bring US credit cards to affluent foreigners",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48881/karta-raises-50m-to-bring-us-credit-cards-to-affluent-foreigners?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "title": "Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/commerce/ecommerce/2026/google-brings-direct-checkout-to-youtube-ads-through-commerce-protocol/",
       "topic": "Payments"
     },
     {
-      "date": "2026-12-09",
-      "title": "What It Actually Takes to Win the Digital Wallet Race at the Infrastructure Layer",
+      "date": "2026-12-10",
+      "title": "US Regulators Cut Bank Capital Requirements",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-cut-bank-capital-requirements/",
+      "topic": "Banking"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Third Coast Bank forms partnership with online estate planning platform Paige",
       "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33714/what-it-actually-takes-to-win-the-digital-wallet-race-at-the-infrastructure-layer?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "url": "https://www.finextra.com/pressarticle/111945/third-coast-bank-forms-partnership-with-online-estate-planning-platform-paige?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Banking"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "News Flash | What It Means for Banks: The Invisible AI Intruder Inside Your Computer",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33726/news-flash--what-it-means-for-banks-the-invisible-ai-intruder-inside-your-computer?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Banking"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Summit Credit Union picks Mahalo for digital banking services",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111941/summit-credit-union-picks-mahalo-for-digital-banking-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Banking"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Amex weighs in on rate cap",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Cards compete using lounges",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/cards-compete-using-lounges/876948/",
       "topic": "Payments"
     },
     {
@@ -28,91 +63,70 @@
       "source": "Payments Dive",
       "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
       "topic": "Payments"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Merchants back Illinois card law",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/merchants-back-illinois-card-law/876805/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Fiserv speeds up Walmart payments",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
-      "topic": "Payments"
     }
   ],
   "crypto": [
     {
-      "date": "2026-12-09",
-      "title": "Broadridge pilots stock tokenization for employee shareholders",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
+      "date": "2026-12-11",
+      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
+      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-09",
-      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+      "date": "2026-12-11",
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
       "topic": "Crypto payments"
     },
     {
-      "date": "2026-12-09",
-      "title": "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance",
+      "date": "2026-12-11",
+      "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "SEC staff gives Fiat Chain Foundation no-action relief for \u2018use it or lose it\u2019 token",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Bitcoin and Ethereum\u2019s quantum race will heat up in 2027. Here\u2019s what insiders expect",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+      "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-09",
-      "title": "OCC\u2019s Gould says agency is \u2018restoring\u2019 credibility as Democratic oversight looms",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+      "date": "2026-12-10",
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-09",
-      "title": "Crypto exchanges want to replace your bank. They\u2019re building competing \u2018super apps\u2019 in 2027",
+      "date": "2026-12-10",
+      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
+      "url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
       "topic": "Infrastructure"
     }
   ]
