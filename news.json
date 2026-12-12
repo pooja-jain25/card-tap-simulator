@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "fintech": [
     {
-      "date": "2026-12-10",
-      "title": "FDIC Clears Affirm to Build Its Own Bank",
+      "date": "2026-12-12",
+      "title": "Goldman Sachs Scraps Bitcoin ETF",
       "source": "PYMNTS",
-      "url": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/",
+      "url": "https://www.pymnts.com/blockchain/bitcoin/2026/goldman-sachs-scraps-bitcoin-etf/",
       "topic": "Banking"
     },
     {
-      "date": "2026-12-10",
-      "title": "Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol",
+      "date": "2026-12-11",
+      "title": "Rakuten Securities to Pay $12 Each to 2.7 Million Clients After Data Breach",
       "source": "PYMNTS",
-      "url": "https://www.pymnts.com/commerce/ecommerce/2026/google-brings-direct-checkout-to-youtube-ads-through-commerce-protocol/",
+      "url": "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
       "topic": "Payments"
     },
     {
-      "date": "2026-12-10",
-      "title": "US Regulators Cut Bank Capital Requirements",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-cut-bank-capital-requirements/",
-      "topic": "Banking"
+      "date": "2026-12-11",
+      "title": "Samsung Electronics and Adyen expand partnershp",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111951/samsung-electronics-and-adyen-expand-partnershp?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
     },
     {
-      "date": "2026-12-10",
-      "title": "Third Coast Bank forms partnership with online estate planning platform Paige",
+      "date": "2026-12-11",
+      "title": "Amex Offers gets a ChatGPT plugin",
       "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111945/third-coast-bank-forms-partnership-with-online-estate-planning-platform-paige?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Banking"
+      "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
     },
     {
-      "date": "2026-12-10",
-      "title": "News Flash | What It Means for Banks: The Invisible AI Intruder Inside Your Computer",
+      "date": "2026-12-11",
+      "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
       "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33726/news-flash--what-it-means-for-banks-the-invisible-ai-intruder-inside-your-computer?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Banking"
+      "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
     },
     {
-      "date": "2026-12-10",
-      "title": "Summit Credit Union picks Mahalo for digital banking services",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111941/summit-credit-union-picks-mahalo-for-digital-banking-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-11",
+      "title": "Affirm wins FDIC bank approval",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
       "topic": "Banking"
     },
     {
@@ -56,16 +56,65 @@
       "source": "Payments Dive",
       "url": "https://www.paymentsdive.com/news/cards-compete-using-lounges/876948/",
       "topic": "Payments"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Visa CEO rips card rate cap idea",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
-      "topic": "Payments"
     }
   ],
   "crypto": [
+    {
+      "date": "2026-12-11",
+      "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Zcash\u2019s quantum-resistant payment upgrade goes live on official testnet",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "topic": "Infrastructure"
+    },
     {
       "date": "2026-12-11",
       "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
@@ -74,59 +123,10 @@
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-11",
-      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
-      "topic": "Crypto payments"
-    },
-    {
       "date": "2026-12-10",
       "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
       "source": "The Block",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
       "topic": "Infrastructure"
     }
   ]
