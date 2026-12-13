@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "fintech": [
     {
       "date": "2026-12-12",
@@ -13,27 +13,6 @@
       "title": "Rakuten Securities to Pay $12 Each to 2.7 Million Clients After Data Breach",
       "source": "PYMNTS",
       "url": "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Samsung Electronics and Adyen expand partnershp",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111951/samsung-electronics-and-adyen-expand-partnershp?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Amex Offers gets a ChatGPT plugin",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Payments"
     },
     {
@@ -59,6 +38,13 @@
     }
   ],
   "crypto": [
+    {
+      "date": "2026-12-12",
+      "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "topic": "Infrastructure"
+    },
     {
       "date": "2026-12-11",
       "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
@@ -121,13 +107,6 @@
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
       "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-      "topic": "Infrastructure"
     }
   ]
 }
