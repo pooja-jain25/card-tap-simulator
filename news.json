@@ -1,18 +1,39 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "fintech": [
     {
-      "date": "2026-12-12",
-      "title": "Goldman Sachs Scraps Bitcoin ETF",
+      "date": "2026-12-14",
+      "title": "Banks Lobby to Prevent 10% Cap on Credit Card Interest",
       "source": "PYMNTS",
-      "url": "https://www.pymnts.com/blockchain/bitcoin/2026/goldman-sachs-scraps-bitcoin-etf/",
+      "url": "https://www.pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Visa Reports 15% Jump in Black Friday Fraud Attempts",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/visa-reports-15-percent-jump-in-black-friday-fraud-attempts/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Banking"
     },
     {
       "date": "2026-12-11",
-      "title": "Rakuten Securities to Pay $12 Each to 2.7 Million Clients After Data Breach",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/",
+      "title": "Samsung Electronics and Adyen expand partnershp",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111951/samsung-electronics-and-adyen-expand-partnershp?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Amex Offers gets a ChatGPT plugin",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Payments"
     },
     {
@@ -38,6 +59,41 @@
     }
   ],
   "crypto": [
+    {
+      "date": "2026-12-13",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
     {
       "date": "2026-12-12",
       "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
@@ -72,41 +128,6 @@
       "source": "The Block",
       "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
       "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Zcash\u2019s quantum-resistant payment upgrade goes live on official testnet",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-      "topic": "Regulation"
     }
   ]
 }
