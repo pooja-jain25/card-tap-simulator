@@ -1,133 +1,119 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "fintech": [
     {
-      "date": "2026-12-14",
-      "title": "Banks Lobby to Prevent 10% Cap on Credit Card Interest",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Visa Reports 15% Jump in Black Friday Fraud Attempts",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/visa-reports-15-percent-jump-in-black-friday-fraud-attempts/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+      "date": "2026-12-15",
+      "title": "Umnia Bank partners Atos and Backbase for digital transformation",
       "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "url": "https://www.finextra.com/pressarticle/111963/umnia-bank-partners-atos-and-backbase-for-digital-transformation?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Banking"
     },
     {
-      "date": "2026-12-11",
-      "title": "Samsung Electronics and Adyen expand partnershp",
+      "date": "2026-12-14",
+      "title": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce",
       "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111951/samsung-electronics-and-adyen-expand-partnershp?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "url": "https://www.finextra.com/pressarticle/111962/epi-joins-fido-alliance-to-help-develop-secure-payment-standards-for-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Payments"
     },
     {
-      "date": "2026-12-11",
-      "title": "Amex Offers gets a ChatGPT plugin",
+      "date": "2026-12-14",
+      "title": "Tampa Bay Federal Credit Union picks Alkami digital banking platform",
       "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Affirm wins FDIC bank approval",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
+      "url": "https://www.finextra.com/pressarticle/111961/tampa-bay-federal-credit-union-picks-alkami-digital-banking-platform?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Banking"
     },
     {
-      "date": "2026-12-10",
-      "title": "Amex weighs in on rate cap",
+      "date": "2026-12-14",
+      "title": "Visa, Fiserv react to cyberthreats",
       "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
+      "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
       "topic": "Payments"
     },
     {
-      "date": "2026-12-10",
-      "title": "Cards compete using lounges",
+      "date": "2026-12-14",
+      "title": "Will payments flow on YouTube?",
       "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/cards-compete-using-lounges/876948/",
+      "url": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Stop treating the payments page as the bottom of the funnel",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
       "topic": "Payments"
     }
   ],
   "crypto": [
     {
-      "date": "2026-12-13",
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether\u2019s USDT in $10 billion scheme: FT",
+      "date": "2026-12-15",
+      "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-13",
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "date": "2026-12-15",
+      "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-12",
-      "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
+      "date": "2026-12-15",
+      "title": "US states sue to block CFTC\u2019s new prediction market rule",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-11",
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "date": "2026-12-14",
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Crypto payments"
+      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
     },
     {
-      "date": "2026-12-11",
-      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "date": "2026-12-14",
+      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
       "source": "Decrypt",
-      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-11",
-      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-      "topic": "Infrastructure"
+      "date": "2026-12-14",
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+      "topic": "Crypto payments"
     }
   ]
 }
