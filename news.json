@@ -3,37 +3,30 @@
   "fintech": [
     {
       "date": "2026-12-16",
-      "title": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cybersecurity/2026/banking-regulators-tell-senate-deposits-are-safe-despite-ai-and-quantum-threats/",
+      "title": "Deep Dive: The NSA\u2019s cryptography warning is a supplier problem for banks, not a bitcoin problem",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33803/deep-dive-the-nsas-cryptography-warning-is-a-supplier-problem-for-banks-not-a-bitcoin-problem?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Banking"
     },
     {
-      "date": "2026-12-15",
-      "title": "ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/",
-      "topic": "Stablecoins & crypto"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Chime Recruits Intuit CFO Ahead of Planned Stride Bank Acquisition",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/",
+      "date": "2026-12-16",
+      "title": "Banks Aren't Ready to Concede the Commercial Customer",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33800/banks-arent-ready-to-concede-the-commercial-customer?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Banking"
     },
     {
-      "date": "2026-12-15",
-      "title": "European Parliament approves new payment rules to protect against fraud",
+      "date": "2026-12-16",
+      "title": "OceanFirst Bank signs for FIS Commercial Loan Servicing",
       "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
+      "url": "https://www.finextra.com/pressarticle/111990/oceanfirst-bank-signs-for-fis-commercial-loan-servicing?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Banking"
     },
     {
-      "date": "2026-12-15",
-      "title": "HKEX and HKMA launch digital payments option for derivatives after-hours trading",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111977/hkex-and-hkma-launch-digital-payments-option-for-derivatives-after-hours-trading?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-16",
+      "title": "How shoppers pay for the holidays",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/",
       "topic": "Payments"
     },
     {
@@ -44,97 +37,83 @@
       "topic": "Payments"
     },
     {
-      "date": "2026-12-15",
-      "title": "Visa Tap to Phone surpasses one billion transactions",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111976/visa-tap-to-phone-surpasses-one-billion-transactions?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
-    },
-    {
       "date": "2026-12-14",
       "title": "Visa, Fiserv react to cyberthreats",
       "source": "Payments Dive",
       "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Will payments flow on YouTube?",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
       "topic": "Payments"
     }
   ],
   "crypto": [
     {
       "date": "2026-12-16",
-      "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI\u2019s bank charter, and more",
+      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
       "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
       "topic": "Regulation"
     },
     {
       "date": "2026-12-16",
-      "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
       "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-15",
-      "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+      "date": "2026-12-16",
+      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Stablecoin Supply Lowest Level Since 2025",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
-      "topic": "Regulation"
+      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+      "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-15",
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+      "date": "2026-12-16",
+      "title": "Securitize\u2019s tokenized funds can now be used as DeFi collateral on Injective",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
       "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Crypto payments"
     }
   ]
 }
