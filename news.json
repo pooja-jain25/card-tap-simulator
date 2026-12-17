@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "fintech": [
-    {
-      "date": "2026-12-16",
-      "title": "Deep Dive: The NSA\u2019s cryptography warning is a supplier problem for banks, not a bitcoin problem",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33803/deep-dive-the-nsas-cryptography-warning-is-a-supplier-problem-for-banks-not-a-bitcoin-problem?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Banking"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Banks Aren't Ready to Concede the Commercial Customer",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33800/banks-arent-ready-to-concede-the-commercial-customer?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Banking"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "OceanFirst Bank signs for FIS Commercial Loan Servicing",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111990/oceanfirst-bank-signs-for-fis-commercial-loan-servicing?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Banking"
-    },
     {
       "date": "2026-12-16",
       "title": "How shoppers pay for the holidays",
@@ -46,74 +25,74 @@
   ],
   "crypto": [
     {
-      "date": "2026-12-16",
-      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "date": "2026-12-17",
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-16",
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "date": "2026-12-17",
+      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
       "source": "Decrypt",
-      "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Stablecoin Supply Lowest Level Since 2025",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Securitize\u2019s tokenized funds can now be used as DeFi collateral on Injective",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-16",
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+      "date": "2026-12-17",
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
       "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
     }
   ]
 }
