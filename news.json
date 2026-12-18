@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "fintech": [
+    {
+      "date": "2026-12-18",
+      "title": "The Invisible Heist: The Day AI Brought Banks To Their Knees",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33829/the-invisible-heist-the-day-ai-brought-banks-to-their-knees?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Banking"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Block agrees $964m settlement over Cash App AML failures",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Amex, Fiserv expand ties",
+      "source": "Payments Dive",
+      "url": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Bitget secures full Licence from Dubai's Virtual Assets Regulatory Authority",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/112005/bitget-secures-full-licence-from-dubais-virtual-assets-regulatory-authority?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Regulation"
+    },
     {
       "date": "2026-12-16",
       "title": "How shoppers pay for the holidays",
@@ -14,85 +42,78 @@
       "source": "Payments Dive",
       "url": "https://www.paymentsdive.com/news/amex-gleans-card-reset-lessons/885919/",
       "topic": "Payments"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Visa, Fiserv react to cyberthreats",
-      "source": "Payments Dive",
-      "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
-      "topic": "Payments"
     }
   ],
   "crypto": [
     {
-      "date": "2026-12-17",
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "date": "2026-12-18",
+      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-17",
-      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+      "date": "2026-12-18",
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-17",
-      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "date": "2026-12-18",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
       "source": "Decrypt",
-      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-17",
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "date": "2026-12-18",
+      "title": "Japan\u2019s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Jack Dorsey\u2019s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
       "topic": "Crypto payments"
     },
     {
       "date": "2026-12-17",
-      "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "topic": "Regulation"
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "topic": "Crypto payments"
     },
     {
       "date": "2026-12-17",
-      "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "topic": "Crypto payments"
     }
   ]
 }
