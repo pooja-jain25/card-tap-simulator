@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "fintech": [
     {
       "date": "2026-12-18",
@@ -46,6 +46,27 @@
   ],
   "crypto": [
     {
+      "date": "2026-12-20",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Crypto payments"
+    },
+    {
       "date": "2026-12-19",
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
       "source": "Decrypt",
@@ -82,13 +103,6 @@
     },
     {
       "date": "2026-12-18",
-      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-18",
       "title": "French Parliament passes 2027 budget without stablecoin swap tax",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,23 +110,9 @@
     },
     {
       "date": "2026-12-18",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-18",
       "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "topic": "Infrastructure"
     }
   ]
