@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "fintech": [
+    {
+      "date": "2026-12-24",
+      "title": "Santander's Getnet offers Tap to Pay on iPhone in Spain",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/112014/santanders-getnet-offers-tap-to-pay-on-iphone-in-spain?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Paysera launches Visa+, letting clients receive money by mobile number",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/112015/paysera-launches-visa-letting-clients-receive-money-by-mobile-number?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "topic": "Payments"
+    },
     {
       "date": "2026-12-23",
       "title": "South Korea\u2019s Kakao Pay explores won-backed stablecoin with Coinbase",
       "source": "Finextra",
       "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Bybit Pay introduces crypto bill payments in selected LATAM markets",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "topic": "Payments"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Stripe becomes first global EMA to join Swish",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/112013/stripe-becomes-first-global-ema-to-join-swish?utm_medium=rssfinextra&utm_source=finextrafeed",
       "topic": "Payments"
     },
     {
@@ -46,24 +46,66 @@
   ],
   "crypto": [
     {
-      "date": "2026-12-23",
-      "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+      "date": "2026-12-24",
+      "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-23",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-24",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Asia\u2019s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-23",
-      "title": "Ethereum Foundation tests whether AI can handle the network\u2019s future upgrades",
+      "date": "2026-12-24",
+      "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
       "topic": "Infrastructure"
     },
     {
@@ -72,48 +114,6 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
       "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could \u2018spark a liquidity crisis\u2019",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-      "topic": "Regulation"
     }
   ]
 }
