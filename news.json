@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "fintech": [
     {
       "date": "2026-12-24",
@@ -46,6 +46,34 @@
   ],
   "crypto": [
     {
+      "date": "2026-12-25",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Asia\u2019s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "topic": "Infrastructure"
+    },
+    {
       "date": "2026-12-24",
       "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
       "source": "Cointelegraph",
@@ -86,34 +114,6 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-      "topic": "Crypto payments"
     }
   ]
 }
