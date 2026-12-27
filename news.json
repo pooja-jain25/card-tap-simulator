@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "fintech": [
     {
       "date": "2026-12-24",
@@ -45,6 +45,27 @@
     }
   ],
   "crypto": [
+    {
+      "date": "2026-12-27",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "UAE \u2018spy sheikh\u2019 gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
     {
       "date": "2026-12-26",
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -92,27 +113,6 @@
       "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Asia\u2019s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "One Token Is a Third of Tokenized Commodities",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
       "topic": "Infrastructure"
     }
   ]
