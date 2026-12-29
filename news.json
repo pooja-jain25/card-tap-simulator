@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "fintech": [
     {
       "date": "2026-12-24",
@@ -46,73 +46,73 @@
   ],
   "crypto": [
     {
-      "date": "2026-12-28",
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "date": "2026-12-29",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Crypto payments"
     },
     {
-      "date": "2026-12-28",
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+      "date": "2026-12-29",
+      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency \u2018acted unlawfully\u2019",
       "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-28",
-      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "date": "2026-12-29",
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
       "source": "Decrypt",
-      "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+      "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
       "topic": "Crypto payments"
     },
     {
-      "date": "2026-12-28",
-      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+      "date": "2026-12-29",
+      "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-28",
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "date": "2026-12-29",
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-28",
-      "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+      "date": "2026-12-29",
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
       "topic": "Crypto payments"
     }
   ]
