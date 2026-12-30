@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "fintech": [
+    {
+      "date": "2026-12-30",
+      "title": "New York Updates Stablecoin Rules Ahead of Federal GENIUS Act Implementation",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/new-york-updates-stablecoin-rules-ahead-of-federal-genius-act-implementation/",
+      "topic": "Stablecoins & crypto"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
+      "topic": "Stablecoins & crypto"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Banks Spend $2.27 on Prevention for Every Dollar Lost to Fraud",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/banks-spend-2-27-on-prevention-for-every-dollar-lost-to-fraud/",
+      "topic": "Banking"
+    },
     {
       "date": "2026-12-24",
       "title": "Santander's Getnet offers Tap to Pay on iPhone in Spain",
@@ -46,74 +67,74 @@
   ],
   "crypto": [
     {
-      "date": "2026-12-29",
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Crypto payments"
+      "date": "2026-12-30",
+      "title": "Crypto\u2019s 2027 outlook: Bitcoin\u2019s recovery, quantum security and a $600 billion stablecoin market",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+      "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-29",
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency \u2018acted unlawfully\u2019",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+      "date": "2026-12-30",
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "topic": "Regulation"
     },
     {
-      "date": "2026-12-29",
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-30",
+      "title": "\u2018All done behind the scenes\u2019: Vitalik Buterin details Ethereum\u2019s planned switch to quantum-safe wallets",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-29",
-      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "date": "2026-12-30",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+      "topic": "Stablecoins"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "source": "Decrypt",
-      "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
       "topic": "Infrastructure"
     },
     {
-      "date": "2026-12-29",
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "date": "2026-12-30",
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
       "topic": "Stablecoins"
     },
     {
-      "date": "2026-12-29",
-      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+      "date": "2026-12-30",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
       "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-      "topic": "Crypto payments"
     }
   ]
 }
