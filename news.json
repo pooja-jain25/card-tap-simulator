@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "fintech": [
     {
-      "date": "2026-12-30",
-      "title": "New York Updates Stablecoin Rules Ahead of Federal GENIUS Act Implementation",
+      "date": "2026-12-31",
+      "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026",
       "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/new-york-updates-stablecoin-rules-ahead-of-federal-genius-act-implementation/",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/crypto-hack-losses-tripled-to-record-10-billion-in-2026/",
       "topic": "Stablecoins & crypto"
     },
     {
-      "date": "2026-12-30",
-      "title": "7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline",
+      "date": "2026-12-31",
+      "title": "Fees and Software Integration Shape How SMBs Choose Banks",
       "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
-      "topic": "Stablecoins & crypto"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Banks Spend $2.27 on Prevention for Every Dollar Lost to Fraud",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/banks-spend-2-27-on-prevention-for-every-dollar-lost-to-fraud/",
+      "url": "https://www.pymnts.com/smbs/2026/smb-adoption-of-all-in-one-banking-platform-depends-on-fees-and-software-compatibility/",
       "topic": "Banking"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "112 Million Consumers Would Ask AI to Find BNPL for Essentials",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/",
+      "topic": "Payments"
     },
     {
       "date": "2026-12-24",
@@ -67,25 +67,60 @@
   ],
   "crypto": [
     {
+      "date": "2026-12-31",
+      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here\u2019s Who Took It",
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Infrastructure"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "topic": "Infrastructure"
+    },
+    {
       "date": "2026-12-30",
       "title": "Crypto\u2019s 2027 outlook: Bitcoin\u2019s recovery, quantum security and a $600 billion stablecoin market",
       "source": "The Block",
       "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
       "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Regulation"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "\u2018All done behind the scenes\u2019: Vitalik Buterin details Ethereum\u2019s planned switch to quantum-safe wallets",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-      "topic": "Crypto payments"
     },
     {
       "date": "2026-12-30",
@@ -96,44 +131,9 @@
     },
     {
       "date": "2026-12-30",
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "topic": "Crypto payments"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-30",
       "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "source": "Decrypt",
       "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
       "topic": "Infrastructure"
     }
   ]
