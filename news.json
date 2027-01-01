@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "fintech": [
-    {
-      "date": "2026-12-31",
-      "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/crypto-hack-losses-tripled-to-record-10-billion-in-2026/",
-      "topic": "Stablecoins & crypto"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "Fees and Software Integration Shape How SMBs Choose Banks",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/smbs/2026/smb-adoption-of-all-in-one-banking-platform-depends-on-fees-and-software-compatibility/",
-      "topic": "Banking"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "112 Million Consumers Would Ask AI to Find BNPL for Essentials",
-      "source": "PYMNTS",
-      "url": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/",
-      "topic": "Payments"
-    },
     {
       "date": "2026-12-24",
       "title": "Santander's Getnet offers Tap to Pay on iPhone in Spain",
@@ -66,6 +45,27 @@
     }
   ],
   "crypto": [
+    {
+      "date": "2027-01-01",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "topic": "Crypto payments"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "New year, new Congress poised to crash crypto\u2019s party as Warren, Waters and Brown take charge",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+      "topic": "Regulation"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "topic": "Regulation"
+    },
     {
       "date": "2026-12-31",
       "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here\u2019s Who Took It",
@@ -113,27 +113,6 @@
       "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Crypto\u2019s 2027 outlook: Bitcoin\u2019s recovery, quantum security and a $600 billion stablecoin market",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-      "topic": "Stablecoins"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-      "topic": "Infrastructure"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
       "topic": "Infrastructure"
     }
   ]
